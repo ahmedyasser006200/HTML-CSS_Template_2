@@ -27,28 +27,28 @@ ul {
 }
 
 .container {
-  padding-left: 15px;
-  padding-right: 15px;
-  margin-left: auto;
-  margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
 }
 /* Small */
 @media (min-width: 768px) {
-  .container {
-    width: 750px;
-  }
+    .container {
+        width: 750px;
+    }
 }
 /* Medium */
 @media (min-width: 992px) {
-  .container {
-    width: 970px;
-  }
+    .container {
+        width: 970px;
+    }
 }
 /* Large */
 @media (min-width: 1200px) {
-  .container {
-    width: 1170px;
-  }
+    .container {
+        width: 1170px;
+    }
 }
 /* Start Global Rules */
 /* Start Global Components */
@@ -157,9 +157,9 @@ header nav ul {
         top: 100%;
         left: 0;
         width: 100%;
-         background-color: rgb(0 0 0 / 50%);
+        background-color: rgb(0 0 0 / 50%);
     }
-      header nav ul li a {
+    header nav ul li a {
         padding: 15px !important;
     }
 }
@@ -205,7 +205,7 @@ header nav .form i{
     background-image: url(../images/photorealistic-view-owl-bird-night.jpg);
     background-size: cover;
     height: 100vh;
-      position: relative;
+    position: relative;
 }
 
 .landing .overlay {
@@ -239,12 +239,12 @@ header nav .form i{
 }
 
 @media (max-width: 767px) {
-  .landing .text {
-    width: 100%;
-  }
-  .landing .text .content {
-    max-width: 100%;
-  }
+    .landing .text {
+        width: 100%;
+    }
+    .landing .text .content {
+        max-width: 100%;
+    }
 }
 
 .landing .text .content h2 {
@@ -271,9 +271,9 @@ header nav .form i{
 }
 
 @media (max-width: 767px) {
-  .landing .change-background {
-    display: none;
-  }
+    .landing .change-background {
+        display: none;
+    }
 }
 
 .landing .fa-angle-left {
@@ -315,8 +315,8 @@ header nav .form i{
 /* End Landing */
 /* Start Services */
 .services {
-  padding-top: var(--section-padding);
-  padding-bottom: var(--section-padding);
+    padding-top: var(--section-padding);
+    padding-bottom: var(--section-padding);
 }
 
 @media (min-width: 768px) {
@@ -610,17 +610,17 @@ header nav .form i{
 
 @media (max-width: 767px) {
     .stats .container .box {
-      flex-basis: 100%;
+        flex-basis: 100%;
     }
 }
 @media (min-width: 768px) {
     .stats .container .box {
-      flex-basis: 50%;
+        flex-basis: 50%;
     }
 }
 @media (min-width: 992px) {
     .stats .container .box {
-      flex-basis: 25%;
+        flex-basis: 25%;
     }
 }
 
@@ -1033,7 +1033,7 @@ header nav .form i{
 }
 
 .contact .content form textarea.main-input {
-  height: 200px;
+    height: 200px;
 }
 
 .contact .content form input[type="submit"] {
@@ -1123,7 +1123,7 @@ header nav .form i{
 }
 
 .footer .social-icons i {
-  padding: 10px 15px;
+    padding: 10px 15px;
 }
 
 .footer .copyright {
